@@ -1,0 +1,2 @@
+git log: Consultar el historial detallado de commits
+git log --oneline: Consultar el historial resumido de commits
